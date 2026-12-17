@@ -1,0 +1,8 @@
+{
+    "best_model": "Random Forest",
+    "test_mae": 97.844,
+    "test_rmse": 97.844,
+    "test_r2": null,
+    "dataset_rows": 5,
+    "data_note": "Trained on physics-informed simulated EV dataset."
+}

@@ -1,0 +1,5 @@
+Model,MAE,MSE,RMSE,R2_Score,CV_R2_Score
+Random Forest,97.844,9573.35,97.844,,-456.9584
+Decision Tree,103.725,10758.876,103.725,,-460.6863
+Gradient Boosting,172.624,29798.91,172.624,,-419.8313
+Linear Regression,219.425,48147.321,219.425,,-361.2919
